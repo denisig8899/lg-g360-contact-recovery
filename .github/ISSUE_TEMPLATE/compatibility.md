@@ -1,8 +1,11 @@
 ---
-name: Phone compatibility / Совместимость телефона
-about: Report a model without publishing contacts / Сообщить о модели без личных данных
-title: '[Compatibility] '
+name: Request a phone model / Заявка на модель
+about: Request support or report compatibility / Запросить поддержку или сообщить о проверке
+title: '[Model] '
 ---
+
+Put the brand and exact model in the title. All technical details below are optional.
+В заголовке укажите марку и точную модель. Остальные поля можно оставить пустыми.
 
 **Do not attach files, raw logs, or contact data. Не прикладывайте файлы, логи и контакты.**
 No IMEI, serial numbers, SIM identifiers, phone numbers, names or encoded data. Never paste the output of a range read (`AT+CPBR=1,20`, etc.).

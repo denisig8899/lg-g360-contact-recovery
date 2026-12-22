@@ -6,6 +6,12 @@ Export names and phone numbers from an LG-G360 flip phone to **vCard 3.0 and UTF
 
 **A serial port can appear even in the wrong mode.** On our phone, moving down once from the first USB menu item selected **COM Port**. Moving down twice selected **Java Connection**. Both showed up as `1004:6000` and `/dev/ttyACM0`, but only COM answered `AT` with `OK`.
 
+## Contact recovery for other feature phones
+
+**Have a Nokia, Samsung, Philips, Fly, Alcatel or another LG with a broken screen?** [Request support for your model](https://github.com/denisig8899/lg-g360-contact-recovery/issues/new?template=compatibility.md) or [check AT command support](#could-another-phone-work). To request support, just name the brand and exact model. No commands or logs are required.
+
+The exporter supports **LG-G360 only**. Other models are candidates for testing if they expose phonebook access over a USB serial port. Do not try the LG button sequence on them or post personal data.
+
 ## What happened
 
 The display ribbon had torn. The original board and keypad still worked, but neither Windows nor Linux initially detected a USB device. Bluetooth discovery did not find the phone. A new directory appeared on a spare microSD after boot, but the phone did not automatically export contacts.

@@ -1,26 +1,18 @@
 ---
-name: Request a phone model / Заявка на модель
-about: Request support or report compatibility / Запросить поддержку или сообщить о проверке
-title: '[Model] '
+name: Worked for me / У меня получилось
+about: Share a successful contact export / Расскажите, как удалось выгрузить контакты
+title: '[Works] '
 ---
 
-Put the brand and exact model in the title. All technical details below are optional.
-В заголовке укажите марку и точную модель. Остальные поля можно оставить пустыми.
+Use the title for the brand and exact model. In the body, a single sentence about how you exported the contacts is enough. An `OK` reply alone does not confirm an export.
 
-**Do not attach files, raw logs, or contact data. Не прикладывайте файлы, логи и контакты.**
-No IMEI, serial numbers, SIM identifiers, phone numbers, names or encoded data. Never paste the output of a range read (`AT+CPBR=1,20`, etc.).
-Не указывайте IMEI, серийные номера, идентификаторы SIM, телефоны или имена даже в кодировке. Не публикуйте ответы на чтение записей.
+В заголовке укажите марку и точную модель. В тексте хватит одной фразы о том, как вы выгрузили контакты. Одного ответа `OK` от телефона недостаточно.
 
-- Exact model / Модель:
-- OS and firmware version, if known / ОС и версия прошивки:
-- USB menu, starting selection and keys / Меню USB, начальный пункт и кнопки:
-- USB VID:PID, interface count / USB ID, число интерфейсов:
-- Port type only / Тип порта (ttyACM, ttyUSB, COM):
-- `AT` → OK, ERROR or timeout / ответ или тайм-аут:
-- `AT+CPBS?` → storage code only / только код памяти (ME, SM, …):
-- `AT+CPBR=?` → supported index range only / только диапазон позиций:
-- `AT+CSCS=?` → charset names only / только названия кодировок:
-- What was verified on real hardware? / Что проверили на самом телефоне?
+This is a public record of successful exports. The author does not offer personal assistance or data recovery services.
 
-Leave unknown fields blank. Do not send commands to an unidentified serial interface.
-Неизвестные поля оставьте пустыми. Не отправляйте команды в неопознанный порт.
+Здесь владельцы телефонов делятся успешным опытом. Автор не оказывает индивидуальную помощь и не восстанавливает данные на заказ.
+
+**No attachments, logs, contact details, IMEI or serial numbers.**
+**Не прикладывайте файлы, логи, контакты, IMEI или серийные номера.**
+
+What worked / Что сработало:

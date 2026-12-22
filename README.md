@@ -8,9 +8,11 @@ Export names and phone numbers from an LG-G360 flip phone to **vCard 3.0 and UTF
 
 ## Contact recovery for other feature phones
 
-**Have a Nokia, Samsung, Philips, Fly, Alcatel or another LG with a broken screen?** [Request support for your model](https://github.com/denisig8899/lg-g360-contact-recovery/issues/new?template=compatibility.md) or [check AT command support](#could-another-phone-work). To request support, just name the brand and exact model. No commands or logs are required.
+This is a do-it-yourself guide. The author does not offer data recovery services or one-on-one support. There are no commitments to add new models.
 
-The exporter supports **LG-G360 only**. Other models are candidates for testing if they expose phonebook access over a USB serial port. Do not try the LG button sequence on them or post personal data.
+The exporter works with **LG-G360 only**. If you have a Nokia, Samsung, Philips, Fly, Alcatel or another LG, you can [check which AT commands your phone supports](#could-another-phone-work). Do not use the LG-G360 button sequence on a different phone.
+
+**Did you export contacts from another model?** If you like, [share what worked](https://github.com/denisig8899/lg-g360-contact-recovery/issues/new?template=compatibility.md). Just name the exact model and describe what you did so other owners can find your result.
 
 ## What happened
 
@@ -87,7 +89,7 @@ For another model, consult its manual first. Only on a positively identified, do
 - `AT+CPBR=?`: does it advertise a slot range? Keep the question mark; a numeric range would request private records.
 - `AT+CSCS=?`: is `UCS2` listed?
 
-Even if all succeed, the port settings, first index, name encoding, number format and optional fields can differ. Keep the LG model check in place. A different handset needs a separately tested profile. [Report compatibility on GitHub](https://github.com/denisig8899/lg-g360-contact-recovery/issues/new?template=compatibility.md).
+Even if all succeed, the port settings, first index, name encoding, number format and optional fields can differ. Keep the LG model check in place. An `OK` reply alone does not confirm that you can read contacts.
 
 **Never post your exports, raw serial logs, IMEI, serial numbers or encoded contact data.** Hexadecimal names are reversible. The issue template asks only for non-personal diagnostics.
 
